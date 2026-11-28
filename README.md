@@ -1,5 +1,4 @@
-## Hi there 👋
-Это мои первые шаги.
+Привет! Я начинающий Frontend-разработчик. Верстаю адаптивные сайты по макетам Figma. Изучаю JavaScript и ищу стажировку или junior-позицию.
 <!--
 **PetrLevchenko/PetrLevchenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
